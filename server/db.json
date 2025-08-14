@@ -2,77 +2,74 @@
   "password": {
     "value": "letmein123"
   },
+  "centeralEvents": [
+    {
+      "id": "26374d52-9f0f-4d83-b17f-65e3e3d758f0",
+      "name": "Release",
+      "start": "2025-08-07",
+      "end": "2025-08-07"
+    },
+    {
+      "id": "afcb77b4-f602-4a08-9f65-e32a312c2cd4",
+      "name": "2025 - Q2 Planning",
+      "start": "2025-08-16",
+      "end": "2025-08-21"
+    }
+  ],
+  "people": [
+    {
+      "id": "26374d52-9f0f-4d83-b17f-65e3e3d158f1",
+      "name": "Emre",
+      "team": "Frontend",
+      "domain": "React",
+      "location": "Germany - DE - NI"
+    },
+    {
+      "id": "e1716a09-36ee-4377-acd4-22864200a2c1",
+      "name": "Hakan",
+      "team": "Backend",
+      "domain": "DevOps",
+      "location": "Germany - DE - BE"
+    },
+    {
+      "id": "1f18abf8-9c5b-445c-8bce-06561f480b35",
+      "name": "Ozan",
+      "team": "QA",
+      "domain": "Node.js",
+      "location": "Portugal - PT"
+    }
+  ],
   "events": [
     {
       "id": "26374d52-9f0f-4d83-b17f-65e3e3d158f0",
-      "name": "Alice",
+      "user_id": "26374d52-9f0f-4d83-b17f-65e3e3d158f1",
       "start": "2025-08-07",
       "end": "2025-08-15",
-      "type": "Vacation",
-      "team": "Frontend",
-      "domain": "React",
-      "location": "Munich"
+      "type": "Vacation"
     },
     {
-      "id": "7a8ccc49-4f30-4968-b945-5089d7203287",
-      "name": "Bob",
-      "start": "2025-08-04",
-      "end": "2025-08-23",
+      "id": "afcb77b4-f602-4a08-9f65-e32a312c2c14",
+      "user_id": "26374d52-9f0f-4d83-b17f-65e3e3d158f1",
       "type": "Sick Leave",
-      "team": "Frontend",
-      "domain": "Node.js",
-      "location": "Munich"
+      "start": "2025-08-16",
+      "end": "2025-08-21"
     },
     {
-      "id": "7251d5d9-61d4-4f76-8e9a-b4159e426539",
-      "name": "Emre",
-      "type": "Work from Home",
-      "team": "Frontend",
-      "domain": "Node.js",
-      "location": "Berlin",
+      "id": "9d6e61df-b4d9-40de-b1c4-424e5513026e",
+      "user_id": "1f18abf8-9c5b-445c-8bce-06561f480b35",
+      "type": "Sick Leave",
       "start": "2025-08-04",
-      "end": "2025-08-28"
+      "end": "2025-08-14"
+    },
+    {
+      "id": "e5dc88b1-e6b2-4028-ad5c-de1f26b71733",
+      "user_id": "26374d52-9f0f-4d83-b17f-65e3e3d158f1",
+      "type": "Vacation",
+      "start": "2025-10-03",
+      "end": "2025-10-05"
     }
   ],
   "dropdowns": {
-    "item": {
-      "names": [
-        "Alice",
-        "Bob",
-        "Charlie"
-      ],
-      "types": [
-        "Vacation",
-        "Sick Leave",
-        "Work from Home"
-      ],
-      "teams": [
-        "Frontend",
-        "Backend",
-        "QA"
-      ],
-      "domains": [
-        "React",
-        "Node.js",
-        "DevOps"
-      ],
-      "locations": [
-        "Berlin",
-        "Munich",
-        "Remote"
-      ],
-      "typeColors": {
-        "Vacation": "#52c41a",
-        "Sick Leave": "#f5222d",
-        "Work from Home": "#1890ff"
-      }
-    },
-    "names": [
-      "Alice",
-      "Bob",
-      "Charlie",
-      "Emre"
-    ],
     "types": [
       "Vacation",
       "Sick Leave",
@@ -89,14 +86,14 @@
       "DevOps"
     ],
     "locations": [
-      "Berlin",
-      "Munich",
-      "Remote"
+      "Portugal - PT",
+      "Germany - DE - NI",
+      "Germany - DE - BE"
     ],
     "typeColors": {
-      "Vacation": "#52c41a",
-      "Sick Leave": "#f5222d",
-      "Work from Home": "#1890ff"
+      "Vacation": "magenta",
+      "Sick Leave": "green",
+      "Work from Home": "blue"
     }
   }
 }
